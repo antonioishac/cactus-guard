@@ -36,12 +36,12 @@ dependencies:
   cupertino_icons: ^1.0.8
   dio: ^5.11.1
   flutter_riverpod: ^3.5.0
-  go_router: ^18.1.3
+  go_router: ^18.1.5
   flutter_secure_storage: ^11.2.0
   local_auth: ^3.0.2
-  flutter_local_notifications: ^23.0.0
+  flutter_local_notifications: ^23.0.4
   intl: ^0.20.2
-  flutter_svg: ^2.3.2
+  flutter_svg: ^2.5.1
   flutter_localizations:
     sdk: flutter
 
